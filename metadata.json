@@ -1,0 +1,6 @@
+{
+  "name": "THE HUMAN CONDITION",
+  "description": "Question everything. Understand something. Discover yourself. An interconnected universe of philosophy, psychology, society, neuroscience, science, technology, and existence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
